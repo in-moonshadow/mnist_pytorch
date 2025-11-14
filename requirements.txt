@@ -1,0 +1,12 @@
+#pip install -r requirements.txt
+#不一定完全，哪里少了补哪里即可
+matplotlib
+numpy
+Pillow
+scikit_learn
+seaborn
+torch
+tqdm
+matplotlib
+json
+datetime
