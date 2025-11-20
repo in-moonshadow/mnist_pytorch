@@ -8,5 +8,4 @@ seaborn
 torch
 tqdm
 matplotlib
-json
 datetime
